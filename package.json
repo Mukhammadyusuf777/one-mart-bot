@@ -1,0 +1,16 @@
+{
+  "name": "one-mart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "geolib": "^3.3.4",
+    "node-telegram-bot-api": "^0.63.0"
+  }
+}
