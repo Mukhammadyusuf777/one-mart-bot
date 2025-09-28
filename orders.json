@@ -1,0 +1,109 @@
+[
+  {
+    "order_id": 1759044934589,
+    "order_number": 1001,
+    "date": "2025-09-28T07:35:34.589Z",
+    "customer_chat_id": 5625859545,
+    "customer_phone": "+998882340226",
+    "cart": [
+      {
+        "id": 1759044901777,
+        "productId": 120,
+        "name": "Flavis (mohito) 1.25L",
+        "price": 13000,
+        "quantity": 4,
+        "type": "standard"
+      }
+    ],
+    "delivery_cost": 5000,
+    "total": 57000,
+    "location": {
+      "latitude": 40.76296,
+      "longitude": 72.287226
+    },
+    "status": "new",
+    "comment": null
+  },
+  {
+    "order_id": 1759045949390,
+    "order_number": 1002,
+    "date": "2025-09-28T07:52:29.390Z",
+    "customer_chat_id": 5625859545,
+    "customer_phone": "+998882340226",
+    "cart": [
+      {
+        "id": 1759045887880,
+        "productId": 205,
+        "name": "Qatiq Xamidov (kichik)",
+        "price": 8000,
+        "quantity": 3,
+        "type": "standard"
+      },
+      {
+        "id": 1759045896605,
+        "productId": 221,
+        "name": "Yog' Milter 5.0L",
+        "price": 120000,
+        "quantity": 1,
+        "type": "standard"
+      }
+    ],
+    "delivery_cost": 0,
+    "total": 144000,
+    "location": {
+      "latitude": 40.76789,
+      "longitude": 72.304676
+    },
+    "status": "delivering",
+    "comment": null
+  },
+  {
+    "order_id": 1759046629988,
+    "order_number": 1003,
+    "date": "2025-09-28T08:03:49.988Z",
+    "customer_chat_id": 7790411205,
+    "customer_phone": "998907638884",
+    "cart": [
+      {
+        "id": 1759046453058,
+        "productId": 369,
+        "name": "ermak Qurtob (4 xil)",
+        "price": 9000,
+        "quantity": 1,
+        "type": "standard"
+      },
+      {
+        "id": 1759046495370,
+        "productId": 489,
+        "name": "Pampers Gizmo 5",
+        "price": 28000,
+        "quantity": 1,
+        "type": "standard"
+      },
+      {
+        "id": 1759046553198,
+        "productId": 367,
+        "name": "Semechka ermak 160gr",
+        "price": 20000,
+        "quantity": 3,
+        "type": "standard"
+      },
+      {
+        "id": 1759046580553,
+        "productId": 513,
+        "name": "Albom",
+        "price": 6000,
+        "quantity": 1,
+        "type": "standard"
+      }
+    ],
+    "delivery_cost": 0,
+    "total": 103000,
+    "location": {
+      "latitude": 40.764583,
+      "longitude": 72.282473
+    },
+    "status": "completed",
+    "comment": null
+  }
+]
