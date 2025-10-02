@@ -1,11 +1,18 @@
 {
+<<<<<<< HEAD
   "name": "one-mart-bot",
   "version": "1.0.0",
   "description": "Telegram bot for One Mart shop",
+=======
+  "name": "one-mart",
+  "version": "1.0.0",
+  "description": "",
+>>>>>>> fce0dc2b4e9ea8449f3b290eda41695eaeb36839
   "main": "bot.js",
   "scripts": {
     "start": "node bot.js"
   },
+<<<<<<< HEAD
   "engines": {
     "node": "18.x" 
   },
@@ -14,5 +21,13 @@
     "geolib": "^3.3.4",
     "node-telegram-bot-api": "^0.63.0",
     "express": "^4.19.2" 
+=======
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "geolib": "^3.3.4",
+    "node-telegram-bot-api": "^0.63.0"
+>>>>>>> fce0dc2b4e9ea8449f3b290eda41695eaeb36839
   }
 }

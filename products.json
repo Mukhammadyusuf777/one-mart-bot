@@ -1,5 +1,6 @@
 {
   "categories": [
+<<<<<<< HEAD
     {
       "id": "mevalar_sabzavotlar",
       "name": "Mevalar va Sabzavotlar 🍎"
@@ -44,6 +45,19 @@
       "id": "stationery",
       "name": "Kanselyariya 📝"
     }
+=======
+    { "id": "mevalar_sabzavotlar", "name": "Mevalar va Sabzavotlar 🍎" },
+    { "id": "drinks", "name": "Ichimliklar 🥤" },
+    { "id": "dairy_cheese", "name": "Sut mahsulotlari va Pishloqlar 🧀" },
+    { "id": "oils_fats", "name": "Yog'lar 🧈" },
+    { "id": "meat_sausage", "name": "Go'sht va kolbasa mahsulotlari 🍖" },
+    { "id": "sweets_bakery", "name": "Shirinliklar, Pechenye va Pishiriqlar 🍪" },
+    { "id": "candies_gum", "name": "Konfetlar va Saqichlar 🍬" },
+    { "id": "snacks", "name": "Sneklar va Gazaklar 🥨" },
+    { "id": "pasta_noodles", "name": "Makaron mahsulotlari 🍝" },
+    { "id": "household_hygiene", "name": "Maishiy kimyo va Gigiyena 🧼" },
+    { "id": "stationery", "name": "Kanselyariya 📝" }
+>>>>>>> fce0dc2b4e9ea8449f3b290eda41695eaeb36839
   ],
   "products": [
     {
@@ -3370,8 +3384,13 @@
     {
       "id": 370,
       "category": "snacks",
+<<<<<<< HEAD
       "name": "900",
       "price": 9000,
+=======
+      "name": "Yong'oq (pachkali, 3 xil)",
+      "price": 10000,
+>>>>>>> fce0dc2b4e9ea8449f3b290eda41695eaeb36839
       "pricing_model": "standard",
       "description": null,
       "photo_url": "https://i.ibb.co/mr2pYJ4J/photo-70-2025-09-25-19-17-53.jpg"
